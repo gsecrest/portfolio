@@ -1,0 +1,8 @@
+glennnexus.io {
+	encode zstd gzip
+	reverse_proxy portfolio:3000
+}
+
+www.glennnexus.io {
+	redir https://glennnexus.io{uri} permanent
+}
